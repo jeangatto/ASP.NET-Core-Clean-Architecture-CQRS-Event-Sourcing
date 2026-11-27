@@ -15,6 +15,7 @@
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <AccelerateBuildsInVisualStudio>true</AccelerateBuildsInVisualStudio>
     <ContinuousIntegrationBuild Condition="'$(GITHUB_ACTIONS)' == 'true'">true</ContinuousIntegrationBuild>
+    <ServerGarbageCollection>true</ServerGarbageCollection>
     <NoWarn>$(NoWarn);1591;NU1903</NoWarn>
   </PropertyGroup>
 </Project>
